@@ -1,6 +1,6 @@
 ---
 substitutions:
-  name: m5atom-dev
+  name: ashp
   friendly_name: "ASHP"
 
 packages:
