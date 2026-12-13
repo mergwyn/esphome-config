@@ -1,7 +1,7 @@
 ---
 substitutions:
   name: old-ashp
-  friendly_name: "Samsung ASHP"
+  friendly_name: "ASHP Old"
 
 packages:
   base: !include packages/base.yaml
