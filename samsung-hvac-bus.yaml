@@ -1,6 +1,6 @@
 ---
 substitutions:
-  name: samsung-ashp
+  name: old-ashp
   friendly_name: "Samsung ASHP"
 
 packages:
