@@ -6,6 +6,9 @@ substitutions:
 packages:
   base: !include packages/base.yaml
   atom: !include packages/hardware/m5atom.yaml
+
+wifi:
+  use_address: old_ashp.theclarkhome.com
   
 web_server:
   port: 80
