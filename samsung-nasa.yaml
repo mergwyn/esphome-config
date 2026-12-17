@@ -310,6 +310,7 @@ sensor:
   # 0 = Off, 1 = Cool, 2 = Heat (from NASA docs)
   - platform: samsung_nasa
     message: 0x406a
+    nasa_device_id: inside
     name: Zone 2 Heating Status
     id: zone2_heating
   - platform: samsung_nasa
