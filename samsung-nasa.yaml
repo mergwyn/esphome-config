@@ -302,13 +302,22 @@ sensor:
   - platform: samsung_nasa
     message: 0x4069  # TODO need to make this an enum
     nasa_device_id: inside
-    name: Zone Heating Status
-    id: zone_heating
+    name: Zone 1 Heating Status
+    id: zone1_heating
+   # 0x406A: ENUM_IN_THERMOSTAT2
+  # On control board the on/off thermostat is connected to Pin B22
+  # Pin B22 is a command input (Command Signal Zone 2 Heating)
+  # 0 = Off, 1 = Cool, 2 = Heat (from NASA docs)
+  - platform: samsung_nasa
+    message: 0x406a
+    name: Zone 2 Heating Status
+    id: zone2_heating
   - platform: samsung_nasa
     message: 0x40c4  # 4054
     nasa_device_id: inside
     name: Compressor PWM
     id: compressor_pwm
+
   - platform: samsung_nasa
     message: 0x8238
     nasa_device_id: outside
