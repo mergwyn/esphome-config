@@ -196,7 +196,7 @@ select:
   - platform: samsung_nasa
     fsv: 2093
     nasa_device_id: inside
-    name: External Thermostat Application - Cooling
+    name: Room Stat Control
     id: fsv_2093
   - platform: samsung_nasa  # 4051
     message: 0x40c2
