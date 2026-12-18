@@ -185,18 +185,18 @@ select:
     id: fsv_2041
   - platform: samsung_nasa
     fsv: 2091
-    name: External Thermostat Application (WL1)
+    name: WL1 Thermostat Control Mode
     nasa_device_id: inside
     id: fsv_2091
   - platform: samsung_nasa
     fsv: 2092
     nasa_device_id: inside
-    name: External Thermostat Application (WL2)
+    name: WL2 Thermostat Control Mode
     id: fsv_2092
   - platform: samsung_nasa
     fsv: 2093
     nasa_device_id: inside
-    name: Room Stat Control
+    name: Wired Controller Thermostat Mode
     id: fsv_2093
   - platform: samsung_nasa  # 4051
     message: 0x40c2
