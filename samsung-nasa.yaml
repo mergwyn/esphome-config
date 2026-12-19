@@ -46,22 +46,22 @@ number:
     # TODO not needed?
     message: 0x4201
     name: Zone 1 Target Temp
-    internal: true
+    internal: false
     nasa_device_id: inside
     id: zone_target_temp
   - platform: samsung_nasa
     message: 0x4247
     name: Water Outlet Target Temperature
-    internal: true
+    internal: false
     nasa_device_id: inside
     id: water_outlet_target_temperature
-#  - platform: samsung_nasa
+  - platform: samsung_nasa
 #    # TODO not needed?
-#    message: 0x42D6
-#    name: Zone 2 Target Temp
-#    internal: true
-#    nasa_device_id: inside
-#    id: zone2_target_temp
+    message: 0x42D6
+    name: Zone 2 Target Temp
+    internal: false
+    nasa_device_id: inside
+    id: zone2_target_temp
   - platform: samsung_nasa
     message: 0x4252
     name: DHW Max Temperature
