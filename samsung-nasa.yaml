@@ -243,14 +243,14 @@ sensor:
     message: 0x4203
     nasa_device_id: inside
     name: Zone 1 Indoor Temp
-    internal: true
+    internal: false
     id: zone_room_temp
   - platform: samsung_nasa
     # TODO not needed?
     message: 0x42D4
     nasa_device_id: inside
     name: Zone 2 Indoor Temp
-    internal: true
+    internal: false
     id: zone2_room_temp
 
   # Valves & Pumps
